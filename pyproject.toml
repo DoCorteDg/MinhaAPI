@@ -1,0 +1,18 @@
+[project]
+name = "minha-api"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Diego",email = "dieguinhodias2@outlook.com"}
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi (>=0.167.0,<0.168.0)",
+    "sqlalchemy (>=2.1.10,<3.0.0)",
+    "uvicorn[standard] (>=0.56.0,<0.57.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
